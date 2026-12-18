@@ -1,0 +1,97 @@
+html {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  display: inline-block;
+  text-align: center;
+}
+
+td {
+  padding: 5px 10px;
+  min-width: 6em;
+  height: 1em;
+}
+thead {
+  background-color: DarkKhaki;
+}
+
+th {
+  padding: 5px;
+  font-size: 1.1em;
+}
+
+tbody {
+  font-size: 0.9em;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(HoneyDew 10%,LightGreen);
+}
+
+tr[class="read"] span[class="status"] {
+  background-image: linear-gradient(YellowGreen 60%, PaleGreen);
+  border: 1px solid green;
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(Ivory 10%,LemonChiffon);
+}
+
+tr[class="in-progress"] span[class="status"] {
+  background-image: linear-gradient(Gold 60%, PaleGoldenrod);
+  border: 1px solid DarkKhaki;
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(AliceBlue 10%,SkyBlue);
+}
+
+tr[class="to-read"] span[class="status"] {
+  background-image: linear-gradient(DeepSkyBlue 60%, PaleTurquoise);
+  border: 1px solid blue;
+}
+
+span {
+  display: inline-block;
+}
+
+span[class="status"], span[class^="rate"] {
+  padding: 5px;
+  height: 20px;
+  width: 70px;
+  line-height: 20px;
+}
+
+span[class^="rate"] > span {
+  border: 0.1em solid black;
+  border-radius: 50%;
+  height: 1em;
+  width: 1em;
+  background: white;
+  margin: 1px;
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(Gold 10%, yellow);
+}
+
+span[class~="two"] span:nth-child(-n+2) {
+  background-image: linear-gradient(Gold 10%, yellow);
+}
+
+span[class~="one"] span:first-child {
+  background-image: linear-gradient(Gold 10%, yellow);
+}

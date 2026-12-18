@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(90deg, LightSteelBlue, Lavender);
+  display: flex;
+  height: 100vh;
+}
+
+.form-container {
+  background-color: #F5F5DC;
+  border-radius: 20px;
+  padding: 1px;
+  width: 300px;
+  margin: auto;
+}
+
+label {
+  margin: 0 auto;
+  color: darkslategray;
+  display: block;
+  text-align: center;
+}
+input, textarea {
+  width: 80%;
+  padding: 3px;
+  margin: 10px auto;
+  display: block;
+  text-align: center;
+}
+
+button {
+  background-color: yellowgreen;
+  font-size: 90%;
+  width: 90%;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+}
+
+button:hover {
+  background-color: dodgerblue;
+}
+
+h2 {
+  text-align: center;
+  color: darkslategray;
+}

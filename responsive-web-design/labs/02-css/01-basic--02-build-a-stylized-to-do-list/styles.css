@@ -1,0 +1,33 @@
+.todo-list > li {
+  border: 3px solid slategray;
+  border-radius: 15px;
+  margin-top: 10px;
+  padding: 5px;
+  background-color: azure;
+  max-width: 300px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:link {
+  text-decoration: none;
+  color: red
+}
+
+a:hover {
+  color: blue
+}
+
+a:active {
+  color: lightblue;
+}
+
+a:focus {
+  outline: 1px solid blue;
+}
+
+a:visited {
+  color: green
+}

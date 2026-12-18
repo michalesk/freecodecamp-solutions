@@ -1,0 +1,56 @@
+body {
+  width: 500px;
+  text-align: center;
+  color: MidnightBlue;
+}
+
+.feature-card-container {
+  display: inline-block;
+
+}
+
+.feature-card {
+  display: block;
+  width: 200px;
+  height: 150px;
+  background-color: white;
+  border: 2px solid dodgerBlue;
+  border-radius: 15px;
+  margin: 10px auto;
+}
+
+input {
+  display: block;
+  appearance:none;
+  width: 15px;
+  height: 15px;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color: white;
+  border: 2px solid dodgerBlue;
+  border-radius: 5px;
+}
+
+input:checked {
+  background-color: green;
+  border-color: green;
+  color:white;
+}
+
+input:checked::after {
+  content: "✓";
+  text-align: center;
+  line-height: 15px;
+}
+
+h1 {
+  margin: 0;
+}
+h2 {
+  font-size: 15px;
+}
+
+p {
+  font-size: 12px;
+  padding: 10px;
+}

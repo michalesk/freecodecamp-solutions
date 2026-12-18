@@ -1,0 +1,89 @@
+*, ::before, ::after {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    min-width: 720px;
+    max-width: 920px;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+.newspaper-layout {
+  display: grid;
+  grid-template-areas:
+    'title title title'
+    'feature-article feature-article cover-image'
+    'secondary-article secondary-article cover-image'
+    'small-article1 small-article2 small-article3';
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto repeat(3, 1fr);
+    grid-gap: 1rem;
+    padding: 1rem;
+}
+
+.title {
+  grid-area: title;
+  background-color: DarkSlateGray;
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.feature-article {
+  grid-area: feature-article;
+  background-color: WhiteSmoke;
+}
+
+.cover-image {
+  grid-area: cover-image;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: GhostWhite;
+  padding: 1rem;
+}
+
+.cover-image img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 0.5rem;
+}
+
+.secondary-article {
+  grid-area: secondary-article;
+  background-color: WhiteSmoke;
+}
+
+.small-article1 {
+  grid-area: small-article1;
+  background-color: silver;
+}
+
+.small-article2 {
+  grid-area: small-article2;
+  background-color: silver;
+}
+
+.small-article3{
+  grid-area: small-article3;
+  background-color: silver;
+}
+
+h1, h2, h3 {
+  font-family: Arial;
+  padding: 1rem;
+}
+
+p {
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  padding: 1rem;
+}
+
+[class^="small-article"] p {
+  font-size: 0.7rem;
+}

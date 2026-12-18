@@ -1,0 +1,126 @@
+:root {
+  --color0: white;
+  --color1: HoneyDew;
+  --color2: PaleGreen;
+  --color3: YellowGreen;
+  --color4: ForestGreen;
+  --color5: DarkGreen;
+  --solid-border: 0.12rem solid black;
+  --dashed-border: 0.05rem dashed black;
+}
+
+body {
+  background-color: DarkSeaGreen;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 0;
+  font-family: Arial;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.half > td, .sharp > td {
+  height: 1rem;
+  width: 5rem;
+  border-left: var(--solid-border);
+  border-right: var(--solid-border);
+}
+
+th {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.time {
+  vertical-align: top;
+  text-align: right;
+  padding-right: 0.3rem;
+}
+
+.available-0 {
+  background-color: var(--color0);
+}
+
+.available-1 {
+  background-color: var(--color1);
+}
+
+.available-2 {
+  background-color: var(--color2);
+}
+
+.available-3 {
+  background-color: var(--color3);
+}
+
+.available-4 {
+  background-color: var(--color4);
+}
+
+.available-5 {
+  background-color: var(--color5);
+}
+
+.half td {
+  border-bottom: var(--dashed-border);
+}
+
+.sharp td {
+  border-bottom: var(--solid-border);
+}
+
+thead th:not([rowspan="2"]) {
+  border-bottom: var(--solid-border);
+}
+
+#legend {
+  display: flex;
+  margin: 0 auto;
+  vertical-align: center;
+  flex-direction: column;
+}
+
+#legend-title {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+#legend-line {
+  display: flex;
+  width: 100%;
+  vertical-align: center;
+  line-height: 1.5rem;
+}
+
+#legend-gradient {
+  width: 10rem;
+  height: 1.5rem;
+  margin: 0 0.5rem;
+  border: var(--solid-border);
+  background-image: linear-gradient(
+    90deg,
+    var(--color0) 0%,
+    var(--color0) 17%,
+    var(--color1) 17%,
+    var(--color1) 33%,
+    var(--color2) 33%,
+    var(--color2) 50%,
+    var(--color3) 50%,
+    var(--color3) 67%,
+    var(--color4) 67%,
+    var(--color4) 83%,
+    var(--color5) 83%,
+    var(--color5) 100%
+  );
+}

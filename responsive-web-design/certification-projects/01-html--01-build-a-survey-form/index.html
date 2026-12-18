@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Thank you for taking the time to fill this survey form</p>
+
+    <form id="survey-form">
+      <label id="name-label" for="name">Name</label>
+      <input required id="name" type="text" placeholder="Enter your name">
+
+      <br>
+      <label id="email-label" for="email">Email</label>
+      <input required id="email" type="email" placeholder="Enter your email">
+
+      <br>
+      <label id="number-label" for="number">Age (optional)</label>
+      <input id="number" type="number" min="10" max="99" placeholder="Age">
+
+
+      <br>
+      <label for="dropdown">What is your gender?</label>
+      <select id="dropdown">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option selected value="gender-not">Prefer not to say</option>
+      </select>
+
+      
+      <p>Do you know any programming language?</p>
+
+      <input id="language-yes" type="radio" value="yes" name="know-language">
+      <label for="language-yes">Yes</label>
+
+      <input id="language-yes" type="radio" value="no"name="know-language">
+      <label for="language-no">No</label>
+
+      <p>What of these language would you like to learn?</p>
+
+      <input id="c" type="checkbox" value="c" name="learn-language">
+      <label for="c">C</label>
+
+      <input id="cpp" type="checkbox" value="cpp" name="learn-language">
+      <label for="cpp">C++</label>
+
+      <input id="java" type="checkbox" value="java" name="learn-language">
+      <label for="java">Java</label>
+
+      <input id="javascript" type="checkbox" value="javascript" name="learn-language">
+      <label for="javascript">JavaScript</label>
+
+      <input id="python" type="checkbox" value="python" name="learn-language">
+      <label for="python">Python</label>
+
+      <input id="language-not" type="checkbox" value="language-not" name="learn-language">
+      <label for="language-not">None</label>
+
+      <p>Feel free to add any suggestions:</p>
+      <textarea id="suggestions"></textarea>
+
+      <br>
+      <button id="submit">Submit</button>
+    </form>
+  </body>
+</html>

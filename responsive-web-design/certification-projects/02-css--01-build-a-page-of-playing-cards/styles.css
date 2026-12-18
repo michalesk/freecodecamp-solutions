@@ -1,0 +1,62 @@
+body {
+  background-color: green;
+}
+
+#playing-cards {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  width: 180px;
+  height: 250px;
+  border-radius: 15px;
+  border: 1px solid black;
+  box-shadow: 2px 2px 5px black;
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: bold;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+}
+
+.left {
+  align-self: flex-start;
+  padding-right: 5px;
+  padding-bottom: 5px;
+}
+
+.middle {
+  display: flex;
+  align-self: center;
+  flex-direction: column;
+  font-size: 2.5em;
+}
+
+.right {
+  align-self: flex-end;
+  padding-right: 5px;
+  padding-bottom: 5px;
+
+}
+
+
+.black {
+  color: black;
+}
+
+.red {
+  color: red;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}

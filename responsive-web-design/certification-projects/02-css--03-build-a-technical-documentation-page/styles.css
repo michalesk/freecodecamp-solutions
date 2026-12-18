@@ -1,0 +1,147 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  width: 100vw;
+  margin: 0;
+}
+
+main {
+  font-size: 0.9em;
+}
+
+#navbar {
+  display: block;
+  position: fixed;
+  width: 300px;
+  min-width: 299px;
+  height: 100%;
+  background-color: #F5F5DC;
+}
+
+#navbar > header {
+  font-size: 1.5em;
+  text-align: center;
+  padding: 1.5em 0.5em;
+  font-weight: bold
+}
+
+#navbar > ul {
+  list-style-type: none;
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
+
+#navbar li {
+  padding: 1em 1em;
+  border-top: 1px solid black;
+  font-size: 1.1em;
+}
+#navbar a {
+  color: black;
+  text-decoration: none;
+}
+
+#navbar li:hover {
+  background-color: yellowgreen;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#navbar li:last-child {
+  padding: 1.5em 1em;
+  border-bottom: 1px solid black;
+}
+
+#main-doc {
+  display: block;
+  position: absolute;
+  min-width: 299px;
+  margin-left: 310px;
+  padding: 20px 10px;
+}
+
+
+.main-section {
+  border-bottom: 1px solid black;
+  padding-bottom: 10px;
+}
+
+.main-section:last-child {
+  border-bottom: none;
+}
+
+.main-section > :not(header) {
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.main-section header {
+  font-size: 1.3em;
+  text-align: left;
+  font-weight: bold;
+  padding: 25px 0 0 0;
+}
+
+#main-doc :first-child header {
+  padding: 0;
+}
+
+ul {
+  list-style-position: inside;
+  padding: 0 0 0 1em;
+  margin: 0;
+}
+
+section > p {
+  padding: 10px 0 5px 0;
+  margin: 0;
+
+}
+
+code {
+  font-family: Roboto, sans-serif;
+  display: block;
+  background-color: FloralWhite;
+  border: 1px solid black;
+  padding: 0.5em;
+  line-height: 1.3em;
+  box-sizing: border-box;
+  margin: 5px 0;
+}
+
+.comment-code {
+  color: #2B2B2B;
+}
+
+.span-code {
+  background-color: lightgray;
+  border: 1px solid black;
+}
+
+@media screen and (max-width: 768px) {
+  #navbar {
+    font-size: 0.7em;
+    display: block;
+    position: fixed;
+    min-width: 299px;
+    width: 100%;
+    height: 35vh;
+    overflow: scroll;
+    z-index: 999;
+  }
+
+  #main-doc {
+  display: block;
+  position: absolute;
+  min-width: 299px;
+  margin-top: 35vh;
+  margin-left: 0;
+  padding: 20px 10px;
+  overflow: scroll;
+}
+}

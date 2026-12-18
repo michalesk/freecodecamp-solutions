@@ -1,0 +1,62 @@
+.container {
+  background-color: ghostwhite;
+  padding: 20px;
+  display: inline-block;
+  box-shadow: 0px 2px 5px gray;
+  border-radius: 10px;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+form > input, select {
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+form > label, legend {
+  font-weight: bold;
+}
+
+button {
+  background-color: skyblue;
+  width: 100%;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* FOR COMPLETING TESTS */
+
+input:focus, textarea:focus {
+  border-color: blue;
+  outline: none;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: green;
+}
+
+button:hover {
+  background-color: green;
+}
+
+.radio-group input[type="radio"]:checked {
+  border-color: green;
+  background-color: green;
+  box-shadow: 2px 2px 5px black;
+}
+
+.radio-group input[type="radio"]:checked + label {
+  color: green;
+}
+
+input:first-of-type {
+  background-color: lightblue;
+}

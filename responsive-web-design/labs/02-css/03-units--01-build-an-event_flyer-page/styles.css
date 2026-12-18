@@ -1,0 +1,25 @@
+body {
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: mintcream;
+  margin: 0 auto;
+  width: 100vw;
+  min-height: calc(100vh - 50px - 50px)
+}
+
+hr, section {
+  width: 80%;
+  margin: 0 auto;
+  padding: auto;
+
+}
+
+header, footer {
+  width: 80%;
+  margin: 0 auto;
+}
+
+ul {
+  text-align: left;
+}
